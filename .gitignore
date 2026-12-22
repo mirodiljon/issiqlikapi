@@ -1,0 +1,11 @@
+# Maxfiy
+firmware/include/secrets.h
+tools/tokenlar.csv
+backup/
+# Yig'ish
+firmware/.pio/
+.venv/
+__pycache__/
+*.part
+.DS_Store
+tools/qurilmalar.csv
